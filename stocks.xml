@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<stocks>
+  <record><ticker>GOOG</ticker><date>2024-01-02</date><open>138.55</open><high>139.45</high><low>136.48</low><close>138.17</close><volume>23000000</volume></record>
+  <record><ticker>GOOG</ticker><date>2024-01-03</date><open>137.31</open><high>139.63</high><low>137.08</low><close>138.92</close><volume>21000000</volume></record>
+  <record><ticker>GOOG</ticker><date>2024-01-04</date><open>138.39</open><high>138.96</high><low>136.04</low><close>136.39</close><volume>22000000</volume></record>
+  <record><ticker>GOOG</ticker><date>2024-01-05</date><open>136.43</open><high>137.45</high><low>134.65</low><close>135.73</close><volume>24000000</volume></record>
+  <record><ticker>GOOG</ticker><date>2024-01-08</date><open>136.52</open><high>139.46</high><low>136.31</low><close>138.84</close><volume>22000000</volume></record>
+  <record><ticker>GOOG</ticker><date>2024-01-09</date><open>139.45</open><high>141.71</high><low>139.20</low><close>140.95</close><volume>27000000</volume></record>
+  <record><ticker>GOOG</ticker><date>2024-01-10</date><open>140.91</open><high>143.10</high><low>140.79</low><close>142.28</close><volume>26000000</volume></record>
+  <record><ticker>GOOG</ticker><date>2024-01-11</date><open>143.07</open><high>146.34</high><low>142.93</low><close>144.79</close><volume>30000000</volume></record>
+  <record><ticker>GOOG</ticker><date>2024-01-12</date><open>144.85</open><high>145.22</high><low>142.97</low><close>143.51</close><volume>24000000</volume></record>
+  <record><ticker>GOOG</ticker><date>2024-01-16</date><open>142.36</open><high>143.31</high><low>141.62</low><close>142.74</close><volume>25000000</volume></record>
+  <record><ticker>GOOG</ticker><date>2024-01-17</date><open>141.51</open><high>142.30</high><low>140.05</low><close>141.78</close><volume>22000000</volume></record>
+  <record><ticker>GOOG</ticker><date>2024-01-18</date><open>142.95</open><high>144.39</high><low>142.21</low><close>144.06</close><volume>21000000</volume></record>
+  <record><ticker>GOOG</ticker><date>2024-01-19</date><open>144.31</open><high>148.31</high><low>144.07</low><close>147.97</close><volume>32000000</volume></record>
+  <record><ticker>GOOG</ticker><date>2024-01-22</date><open>148.20</open><high>149.40</high><low>147.40</low><close>148.78</close><volume>22000000</volume></record>
+  <record><ticker>GOOG</ticker><date>2024-01-23</date><open>148.99</open><high>149.32</high><low>147.36</low><close>148.31</close><volume>20000000</volume></record>
+  <record><ticker>GOOG</ticker><date>2024-01-24</date><open>149.04</open><high>153.78</high><low>148.66</low><close>153.64</close><volume>34000000</volume></record>
+  <record><ticker>GOOG</ticker><date>2024-01-25</date><open>153.83</open><high>154.49</high><low>152.04</low><close>153.21</close><volume>26000000</volume></record>
+  <record><ticker>GOOG</ticker><date>2024-01-26</date><open>152.65</open><high>154.04</high><low>151.36</low><close>153.78</close><volume>22000000</volume></record>
+  <record><ticker>GOOG</ticker><date>2024-01-29</date><open>153.78</open><high>156.10</high><low>153.39</low><close>155.74</close><volume>28000000</volume></record>
+  <record><ticker>GOOG</ticker><date>2024-01-30</date><open>155.65</open><high>156.84</high><low>153.06</low><close>153.05</close><volume>25000000</volume></record>
+  <record><ticker>GOOG</ticker><date>2024-01-31</date><open>151.66</open><high>154.84</high><low>140.36</low><close>140.55</close><volume>67000000</volume></record>
+  <record><ticker>GOOG</ticker><date>2024-02-01</date><open>142.39</open><high>143.65</high><low>140.36</low><close>141.16</close><volume>34000000</volume></record>
+  <record><ticker>GOOG</ticker><date>2024-02-02</date><open>143.79</open><high>145.59</high><low>142.39</low><close>142.38</close><volume>30000000</volume></record>
+  <record><ticker>GOOG</ticker><date>2024-02-05</date><open>142.99</open><high>144.06</high><low>141.65</low><close>143.41</close><volume>22000000</volume></record>
+  <record><ticker>GOOG</ticker><date>2024-02-06</date><open>143.69</open><high>146.39</high><low>143.34</low><close>145.92</close><volume>23000000</volume></record>
+  <record><ticker>GOOG</ticker><date>2024-02-07</date><open>146.79</open><high>149.07</high><low>146.74</low><close>148.55</close><volume>26000000</volume></record>
+  <record><ticker>GOOG</ticker><date>2024-02-08</date><open>148.66</open><high>149.62</high><low>147.46</low><close>148.91</close><volume>21000000</volume></record>
+  <record><ticker>GOOG</ticker><date>2024-02-09</date><open>149.46</open><high>149.95</high><low>148.13</low><close>149.84</close><volume>20000000</volume></record>
+  <record><ticker>GOOG</ticker><date>2024-02-12</date><open>149.79</open><high>150.32</high><low>148.05</low><close>149.10</close><volume>20000000</volume></record>
+  <record><ticker>GOOG</ticker><date>2024-02-13</date><open>146.10</open><high>146.32</high><low>143.34</low><close>144.20</close><volume>27000000</volume></record>
+  <record><ticker>GOOG</ticker><date>2024-02-14</date><open>144.30</open><high>146.94</high><low>143.65</low><close>145.65</close><volume>22000000</volume></record>
+  <record><ticker>GOOG</ticker><date>2024-02-15</date><open>146.94</open><high>147.26</high><low>144.51</low><close>144.59</close><volume>21000000</volume></record>
+  <record><ticker>GOOG</ticker><date>bad-date</date><open>146.0</open><high>147.0</high><low>144.0</low><close>145.0</close><volume>21000000</volume></record>
+  <record><ticker>GOOG</ticker><date>2024-02-16</date><open></open><high>147.0</high><low>144.0</low><close>145.0</close><volume>21000000</volume></record>
+  <record><ticker>GOOG</ticker><date>2024-02-17</date><open>146.0</open><high>-147.0</high><low>144.0</low><close>145.0</close><volume>21000000</volume></record>
+</stocks>
