@@ -1,0 +1,32 @@
+2026-06-08 12:41:51 | WARNING  | stock_etl | Unparseable date dropped: 'not-a-date'
+2026-06-08 12:41:51 | WARNING  | stock_etl | Unparseable date dropped: 'bad-date'
+2026-06-08 12:41:51 | WARNING  | stock_etl | Dropping 6 rows with null values in required fields
+2026-06-08 12:41:51 | WARNING  | stock_etl | Dropping 4 rows with negative prices or volume
+2026-06-08 12:41:51 | WARNING  | stock_etl | Dropping 1 rows where low_price > high_price
+2026-06-08 12:41:51 | WARNING  | stock_etl | Dropped 1 duplicate (ticker, trade_date) rows
+2026-06-08 12:41:52 | ERROR    | stock_etl | CSV file not found: /tmp/pytest-of-user/pytest-0/test_extract_missing_file0/does_not_exist.csv
+2026-06-08 12:41:52 | WARNING  | stock_etl | Unparseable date dropped: 'bad-date'
+2026-06-08 12:41:52 | WARNING  | stock_etl | Dropping 2 rows with null values in required fields
+2026-06-08 12:41:52 | WARNING  | stock_etl | Dropping 2 rows with negative prices or volume
+2026-06-08 12:41:52 | WARNING  | stock_etl | Dropped 1 duplicate (ticker, trade_date) rows
+2026-06-08 12:41:52 | WARNING  | stock_etl | Dropping 1 rows where low_price > high_price
+2026-06-08 12:41:52 | WARNING  | stock_etl | Unparseable date dropped: 'bad-date'
+2026-06-08 12:41:52 | WARNING  | stock_etl | Dropping 2 rows with null values in required fields
+2026-06-08 12:41:52 | WARNING  | stock_etl | Dropping 2 rows with negative prices or volume
+2026-06-08 12:41:52 | WARNING  | stock_etl | Dropped 1 duplicate (ticker, trade_date) rows
+2026-06-08 17:45:02 | WARNING  | stock_etl | Unparseable date dropped: 'not-a-date'
+2026-06-08 17:45:02 | WARNING  | stock_etl | Unparseable date dropped: 'bad-date'
+2026-06-08 17:45:02 | WARNING  | stock_etl | Dropping 6 rows with null values in required fields
+2026-06-08 17:45:02 | WARNING  | stock_etl | Dropping 4 rows with negative prices or volume
+2026-06-08 17:45:02 | WARNING  | stock_etl | Dropping 1 rows where low_price > high_price
+2026-06-08 17:45:02 | WARNING  | stock_etl | Dropped 1 duplicate (ticker, trade_date) rows
+2026-06-08 17:45:19 | ERROR    | stock_etl | CSV file not found: C:\Users\Yasir\AppData\Local\Temp\pytest-of-Yasir\pytest-0\test_extract_missing_file0\does_not_exist.csv
+2026-06-08 17:45:19 | WARNING  | stock_etl | Unparseable date dropped: 'bad-date'
+2026-06-08 17:45:19 | WARNING  | stock_etl | Dropping 2 rows with null values in required fields
+2026-06-08 17:45:19 | WARNING  | stock_etl | Dropping 2 rows with negative prices or volume
+2026-06-08 17:45:19 | WARNING  | stock_etl | Dropped 1 duplicate (ticker, trade_date) rows
+2026-06-08 17:45:19 | WARNING  | stock_etl | Dropping 1 rows where low_price > high_price
+2026-06-08 17:45:19 | WARNING  | stock_etl | Unparseable date dropped: 'bad-date'
+2026-06-08 17:45:19 | WARNING  | stock_etl | Dropping 2 rows with null values in required fields
+2026-06-08 17:45:19 | WARNING  | stock_etl | Dropping 2 rows with negative prices or volume
+2026-06-08 17:45:19 | WARNING  | stock_etl | Dropped 1 duplicate (ticker, trade_date) rows
